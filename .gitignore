@@ -21,3 +21,4 @@ logs/
 # Local configuration
 application-local.properties
 application-local.yml
+secrets/

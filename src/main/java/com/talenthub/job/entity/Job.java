@@ -421,4 +421,26 @@ public class Job {
     public Instant getUpdatedAt() {
         return updatedAt;
     }
+
+    public void updateEmploymentType(EmploymentType employmentType) {
+        this.employmentType = Objects.requireNonNull(
+                employmentType,
+                "Employment type cannot be null"
+        ).name();
+    }
+
+    public void updateWorkplaceType(WorkplaceType workplaceType) {
+        this.workplaceType = Objects.requireNonNull(
+                workplaceType,
+                "Workplace type cannot be null"
+        ).name();
+    }
+
+    public void updateOpenings(Integer openings) {
+        this.openings = validateOpenings(openings);
+    }
+
+    public void updateClosingDate(LocalDate closingDate) {
+        this.closingDate = closingDate;
+    }
 }
